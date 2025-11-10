@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚡ شفرة المستقبل | Future Code</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <h1 class="logo">⚡ شفرة المستقبل | Future Code</h1>
+      <nav>
+        <button class="nav-btn active" data-section="home">الرئيسية</button>
+        <button class="nav-btn" data-section="services">الخدمات</button>
+        <button class="nav-btn" data-section="booking">الحجز</button>
+        <button class="nav-btn" data-section="contact">تواصل معنا</button>
+        <button class="nav-btn" data-section="works">أعمالنا</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home" class="section active">
+      <div class="hero">
+        <h2>نحو مستقبل مليء بالابتكار والإبداع الرقمي</h2>
+        <p>شفرة المستقبل ليست مجرد اسم، بل فلسفة رقمية تمزج بين التقنية والإبداع.</p>
+        <img src="ChatGPT Image 8 نوفمبر 2025، 05_47_31 ص.png" alt="تقنية مستقبلية" class="hero-img">
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <h2>خدماتنا</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>💻 برمجة</h3>
+          <p>تصميم مواقع، تطبيقات، وبرمجة سكريبتات احترافية.</p>
+          <button class="btn" onclick="openBooking('برمجة')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>🤖 AI / ذكاء اصطناعي</h3>
+          <p>حلول ذكية، أتمتة، روبوتات، وتحليل البيانات.</p>
+          <button class="btn" onclick="openBooking('AI')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>🎮 شحن ألعاب</h3>
+          <p>شحن ببجي وفري فاير بأسعار مميزة وهدايا يومية.</p>
+          <button class="btn" onclick="openBooking('شحن ألعاب')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>🎨 جرافيك / فوتوشوب</h3>
+          <p>تصميم شعارات، بوسترات، ومونتاج فيديوهات.</p>
+          <button class="btn" onclick="openBooking('جرافيك')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>🛡️ الهكر الأخلاقي</h3>
+          <p>اختبار أمان الأنظمة والشبكات باحترافية.</p>
+          <button class="btn" onclick="openBooking('الهكر الأخلاقي')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>⚙️ سوفت وير</h3>
+          <p>حلول برمجية وصيانة لجميع الأجهزة.</p>
+          <button class="btn" onclick="openBooking('سوفت وير')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>📢 حملات إعلانية</h3>
+          <p>إدارة حملات ممولة على جميع المنصات.</p>
+          <button class="btn" onclick="openBooking('حملات إعلانية')">احجز الآن</button>
+        </div>
+        <div class="card">
+          <h3>🌐 موقع إلكتروني</h3>
+          <p>مواقع احترافية فخمة وجذابة.</p>
+          <button class="btn" onclick="openBooking('موقع إلكتروني')">احجز الآن</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="section">
+      <h2>احجز خدمتك الآن</h2>
+      <form id="booking-form">
+        <label>الاسم:
+          <input type="text" id="name" placeholder="الاسم الكامل" required>
+        </label>
+        <label>رقم الهاتف:
+          <input type="tel" id="phone" placeholder="01117197823" required>
+        </label>
+        <label>الخدمة:
+          <select id="service" required>
+            <option value="">اختر الخدمة</option>
+            <option value="برمجة">💻 برمجة</option>
+            <option value="AI">🤖 AI / ذكاء اصطناعي</option>
+            <option value="جرافيك">🎨 جرافيك / فوتوشوب</option>
+            <option value="شحن ألعاب">🎮 شحن ألعاب</option>
+            <option value="سوفت وير">⚙️ سوفت وير</option>
+            <option value="الهكر الأخلاقي">🛡️ الهكر الأخلاقي</option>
+            <option value="حملات إعلانية">📢 حملات إعلانية</option>
+            <option value="موقع إلكتروني">🌐 موقع إلكتروني</option>
+          </select>
+        </label>
+        <button type="submit" class="btn primary">إرسال الحجز</button>
+      </form>
+      <div id="booking-result" class="notice hidden"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>تواصل معنا</h2>
+      <div class="card contact-card">
+        <p>📞 الهاتف: <a href="tel:01031878298">01031878298+</a></p>
+        <p>💬 واتساب: <a href="https://wa.me/201031878298" target="_blank">ابدأ محادثة</a></p>
+        <p>✉️ البريد الإلكتروني: assem201711@gmail.com</p>
+        <p>📍 القاهرة - مصر - بني سويف</p>
+        <p>🌐 <a href="https://assemahmed6532-cmyk.github.io/FutureCode-assem/" target="_blank">موقعنا</a></p>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="section">
+      <h2>أعمالنا</h2>
+      <div class="reviews-slider">
+        <div class="review-card">
+          <a href="https://assemahmed6532-cmyk.github.io/Manarat0Makkah/" target="_blank">
+            <img src="شعار_منارة_مكة-removebg-preview.png" alt="منارة مكة للنظافة">
+          </a>
+          <p>موقع منارة مكة للنظافة — تصميم وتنفيذ كامل.</p>
+        </div>
+        <div class="review-card">
+          <a href="https://assemahmed6532-cmyk.github.io/FutureCode-assem/" target="_blank">
+            <img src="شعار شفرة المستقبل.jpg" alt="شفرة المستقبل">
+          </a>
+          <p>موقع شفرة المستقبل الرسمي — تطوير وواجهة حديثة.</p>
+        </div>
+        <div class="review-card">
+          <img src="شفرة المستقبل20152015.jpg" alt="إعلان رقمي">
+          <p>تصميم إعلان لحملة ممولة على فيسبوك.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> شفرة المستقبل - عاصم أحمد</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
